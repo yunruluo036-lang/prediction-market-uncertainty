@@ -1,0 +1,25 @@
+# Python environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Sensitive information
+.env
+.streamlit/secrets.toml
+
+# Local datasets
+data/raw/*
+data/processed/*
+
+# Preserve directory structure
+!data/raw/.gitkeep
+!data/processed/.gitkeep
