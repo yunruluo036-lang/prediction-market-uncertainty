@@ -1,0 +1,54 @@
+{
+  "start": "2026-10-01 00:00:00+00:00",
+  "end": "2026-10-31 00:00:00+00:00",
+  "expected": 8640,
+  "models": [
+    "Normalized Market",
+    "Logistic Regression",
+    "Gradient Boosting"
+  ],
+  "costs": [
+    0.0,
+    0.02,
+    0.05
+  ],
+  "base_cost": 0.02,
+  "blocks": [
+    6,
+    12,
+    24
+  ],
+  "draws": 2000,
+  "seed": 42,
+  "minimum_coverage": 0.9,
+  "rule_signatures": [
+    "d8a9fa9f9c80518cd33a1a2495e3556505137bf6260b66774869eeac2f7bbe6e"
+  ],
+  "sklearn": "1.9.1",
+  "hashes": {
+    "data/processed/market_observations.parquet": "131777b629827d378e6969f2cb882067c25383325e219f1d5c0caa535f6227a3",
+    "reports/phase4/predictions.parquet": "60412d780f125ac261e26cd581439d54ed84272bdd79ab5a170067a4430773f5",
+    "reports/phase4/experiment_metadata.json": "09c725c12a5360f2146f7c39feb8cfdc9cdf3e69cfb1c6bce663b9b87ed73792",
+    "reports/phase5/config.json": "7b10b1e7f611fbcbc643d91b63b8fdf7d856f4e2167e9a22d7ddccffc678fcc5",
+    "reports/phase5/eligibility.csv": "3ad80329be4952c82423176d97c85e59f1b9a482221c41c53e4bdff6e19bb6d2",
+    "reports/phase6/config.json": "4c31be924db8395de915aefc021f6c5d5372b9233160aeb2d4632c0363a00246",
+    "models/phase4/logistic_regression.joblib": "c5705440f5ab42b022223911d947bebde834c055b4b209c57609db718ac1d517",
+    "models/phase4/gradient_boosting.joblib": "f03bb803360d709eb989648bbbdfda5ec6869e394873cd3bc83524ec2cfe196d",
+    "src/features/engineering.py": "db39baf25fc0b7c125140e360dc233fd42a83177744802600af7cef0f5dd60a2",
+    "src/decision/engine.py": "052eba0eb87487da1dffccbaf8f1389acd668912ccdebd053ca0b2791860b53b",
+    "src/uncertainty/engine.py": "778677b0ce09bbf43d64de44cbdeb0fa937455a42149860cd3501f8dfd78633f",
+    "src/data/client.py": "93184bd3887afadf4886776311a8ca88c324bf4f41b7584a40b25c0d87958da0",
+    "src/data/alignment.py": "d6f02a28a5e093124761be7f7d6b305ae6737f0036e4702af74002c6de200fd7",
+    "scripts/build_dataset.py": "808f301b2b9618778a0a617237109c6bdd2ad6d2a57418d168165b4a707b9135",
+    "src/evaluation/backtest.py": "9cef92a436aa053f784991c128bbbc1cb57032f0236cbcf90bf07011f456455b",
+    "src/evaluation/metrics.py": "a120b29763aa0aee1c3504bcac13cb0a07bb798887d9f6286df6f8902e8fbbb5",
+    "scripts/phase7.py": "594254b695d35301425992e2a36024f1c3371df715126ee1703f995d21f50384"
+  },
+  "limitations": [
+    "Historical price availability assumed 60s lag, not independently verified",
+    "Historical references not executable quotes",
+    "No real fee or bankroll model",
+    "Historical holdout not prospective",
+    "Model provenance checked by prediction reproduction, not proof of original training"
+  ]
+}

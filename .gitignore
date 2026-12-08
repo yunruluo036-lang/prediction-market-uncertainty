@@ -23,3 +23,8 @@ data/processed/*
 # Preserve directory structure
 !data/raw/.gitkeep
 !data/processed/.gitkeep
+
+# Phase 7 local research data
+data/holdout/
+reports/phase7/
+!reports/phase7/protocol.json
